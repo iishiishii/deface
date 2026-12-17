@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: neurodeface
+Version: 0.1.0
+Summary: Deface MRI data with mri_reface, pydeface or FSL fsl_deface, loading tools as Neurodesk/Lmod modules
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pydicom>=2.0
+Provides-Extra: neurodesk
+Requires-Dist: lmod; extra == "neurodesk"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: numpy; extra == "dev"

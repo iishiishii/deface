@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurodeface"
+version = "0.1.0"
+description = "Deface MRI data with mri_reface, pydeface or FSL fsl_deface, loading tools as Neurodesk/Lmod modules"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["pydicom>=2.0"]
+
+[project.optional-dependencies]
+neurodesk = ["lmod"]
+dev = ["pytest", "numpy"]
+
+[project.scripts]
+neurodeface = "neurodeface.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
